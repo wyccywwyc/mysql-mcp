@@ -1,0 +1,4 @@
+mcp[cli]>=1.23.3
+mysql-connector-python>=8.0.33
+python-dotenv>=1.0.0
+

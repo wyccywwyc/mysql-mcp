@@ -1,0 +1,12 @@
+[project]
+name = "mysqlmcp"
+version = "0.1.0"
+description = "MySQL operation MCP server with full CRUD support"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "mcp[cli]>=1.23.3",
+    "mysql-connector-python>=8.0.33",
+    "python-dotenv>=1.0.0",
+]
+
